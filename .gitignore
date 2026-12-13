@@ -1,0 +1,8 @@
+*.class
+patients.txt
+appointments.txt
+prescriptions.txt
+bills.txt
+medicines.txt
+labreports.txt
+*.log
